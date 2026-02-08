@@ -7,8 +7,8 @@ export default defineConfig({
     assets: 'static'
   },
   //Deploy normal project
-  // base: '/project-239/',
-  // site: 'https://dominicnikolai.github.io/project-239/'
+  // base: '/project-481/',
+  // site: 'https://dominicnikolai.github.io/project-481/'
 
   //Deploy 20 Projects
   // base: '/20-projects-with-css/',
